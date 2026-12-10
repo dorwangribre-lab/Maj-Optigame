@@ -1,7 +1,15 @@
 {
     "app":  "OptiGame",
-    "maj":  "2026-10-25 22:27",
+    "maj":  "2026-12-10 14:16",
     "versions":  [
+                     {
+                         "nom":  "OptiGame_v4.ps1",
+                         "version":  "4.0",
+                         "sha256":  "c0e10135be64979537d86dd108b06ac04b3f23515eb3cbfbd1edac2c3aeed21b",
+                         "date":  "2026-12-10",
+                         "notes":  "Souris bloquee sur l\u0027ecran du jeu : plus de souris figee (bords calcules en vrais pixels avec 2 ecrans a des echelles differentes, et securite qui rend la souris apres 1,2 s). Macros et combos : En boucle aussi en mode Prepare (tant que tu tiens l\u0027action, ou jusqu\u0027a ton prochain appui).",
+                         "url":  "https://raw.githubusercontent.com/dorwangribre-lab/Maj-Optigame/main/versions/OptiGame_v4.ps1"
+                     },
                      {
                          "nom":  "OptiGame_v3.2.ps1",
                          "version":  "3.2",
